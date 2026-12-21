@@ -5,6 +5,6 @@ data_table = {1.0: 6.857e-21, 2.0: 2.977e-19, 5.0: 1.366e-17,
 
 for T, value in data_table.items():
     percent_error = abs(thermal_reactivity(T)/value -1)
-    assert percent_error < 0.001, "Looks like you've got too much error"
+    assert percent_error < 0.001, "Percent error too great"
 
-print("No Problems Here")
+print("Passed all tests")
