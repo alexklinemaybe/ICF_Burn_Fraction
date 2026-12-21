@@ -16,7 +16,7 @@ Ignition Facility (NIF). \*\*in progress.\*\*
 
 \- DT thermal reactivity <σv>(T) using the Bosch-Hale fit
 
-&#x20; (`icf.py`), checked against Table VIII of the 1993 updated table (within 0.02%).
+&#x20; (`Thermal_Reactivity.py`), checked against Table VIII of the 1993 updated table (within 0.02%).
 
 
 
